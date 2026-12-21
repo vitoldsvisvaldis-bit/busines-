@@ -70,6 +70,8 @@ The repository now separates **business domains**, **industry sectors** and **cr
 - [Low-Friction Product Validation](docs/low-friction-product-validation.md) — поэтапная проверка Greenhouse Cost Calculator и других продуктовых гипотез.
 - [Website & Conversion System](docs/website-and-conversion-system.md) — проектирование сайта, landing pages, SEO, UX, аналитика и технический запуск.
 - [Customer Acquisition & Growth Intelligence](docs/customer-acquisition-engine.md) — алгоритмический поиск спроса, сигналы намерения, lead scoring, CRM и контролируемая автоматизация привлечения клиентов.
+- [Digital Presence & Discovery Engine](docs/digital-presence-discovery-engine.md) — восстановленная архитектура цифровой идентичности, Entity-Based SEO, структурированной разметки, контент-дистрибуции, мониторинга индексации и коммерческой конверсии.
+- [Business Model Reconstruction Plan](docs/business-model-reconstruction-plan.md) — методика полного аудита репозиториев и активов, доказательств компетенций, коммерческого портфеля, экономики и 12-месячной дорожной карты.
 - [Книги и официальные источники](docs/resources.md) — литература, статистика, право, налоги, закупки и отраслевые материалы.
 
 ## 5. Приоритеты обучения
@@ -177,3 +179,7 @@ The repository now separates **business domains**, **industry sectors** and **cr
 - [Business Model Research Template](templates/BUSINESS_MODEL_RESEARCH.md) — единая форма анализа конкретной идеи.
 
 Это исследовательский портфель, а не утверждение, что GGC уже работает в этих секторах, имеет разрешения, подтверждённый спрос, поставщиков или прибыльную экономику.
+
+**Связанные архитектурные документы:**
+- [Digital Presence & Discovery Engine](docs/digital-presence-discovery-engine.md) — спецификация отдельного слоя цифровой видимости и проверки текущей реализации в Landingpage.
+- [Business Model Reconstruction Plan](docs/business-model-reconstruction-plan.md) — план доказательной реконструкции реальной бизнес-модели SIA Golden Greens Crop.

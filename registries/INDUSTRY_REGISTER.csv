@@ -1,0 +1,11 @@
+id,name,relevance,status,path
+IND-001,Controlled-Environment Agriculture,CORE_HIGH,MAPPED,industries/01-cea-controlled-environment-agriculture/README.md
+IND-002,Agribusiness & Horticulture,HIGH,MAPPED,industries/02-agribusiness-horticulture/README.md
+IND-003,AgTech & Agricultural Equipment,HIGH,MAPPED,industries/03-agritech-agricultural-equipment/README.md
+IND-004,Industrial Automation OT & CPS,HIGH,MAPPED,industries/04-industrial-automation-ot-cps/README.md
+IND-005,Embedded Edge IoT & Hardware,HIGH,MAPPED,industries/05-embedded-edge-iot-hardware/README.md
+IND-006,Software Data & AI Infrastructure,MEDIUM_ADJACENT,MAPPED,industries/06-software-data-ai-infrastructure/README.md
+IND-007,Engineering & Systems Integration Services,HIGH,MAPPED,industries/07-engineering-integration-services/README.md
+IND-008,Cybersecurity & Security Research,ADJACENT_SEPARATE,MAPPED,industries/08-cybersecurity-security-research/README.md
+IND-009,Food Production Processing & Supply Chain,CONDITIONAL,MAPPED,industries/09-food-production-processing-supply-chain/README.md
+IND-010,Research Innovation & Education Ecosystem,HIGH_PARTNER,MAPPED,industries/10-research-innovation-ecosystem/README.md

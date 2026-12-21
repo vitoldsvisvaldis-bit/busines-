@@ -68,6 +68,8 @@ The repository now separates **business domains**, **industry sectors** and **cr
 - [Low-Friction Utility Business](docs/low-friction-utility-business.md) — стратегия простых утилитарных продуктов и упаковки инженерной сложности в понятный результат.
 - [Consumer Psychology & Ethical Design](docs/consumer-psychology-ethical-design.md) — поведенческая экономика, эмоции, мотивация, когнитивная нагрузка, нейробиологические ограничения и этичный UX.
 - [Low-Friction Product Validation](docs/low-friction-product-validation.md) — поэтапная проверка Greenhouse Cost Calculator и других продуктовых гипотез.
+- [Website & Conversion System](docs/website-and-conversion-system.md) — проектирование сайта, landing pages, SEO, UX, аналитика и технический запуск.
+- [Customer Acquisition & Growth Intelligence](docs/customer-acquisition-engine.md) — алгоритмический поиск спроса, сигналы намерения, lead scoring, CRM и контролируемая автоматизация привлечения клиентов.
 - [Книги и официальные источники](docs/resources.md) — литература, статистика, право, налоги, закупки и отраслевые материалы.
 
 ## 5. Приоритеты обучения

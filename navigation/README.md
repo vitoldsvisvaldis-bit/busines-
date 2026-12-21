@@ -9,6 +9,16 @@
 
 > **Access note:** Private repositories are linked for navigation but remain private. A link does not grant access. Do not copy private source material into this public repository.
 
+## Current repository
+
+- **[vitoldsvisvaldis-bit/busines-](https://github.com/vitoldsvisvaldis-bit/busines-)**
+- **Visibility:** PUBLIC
+- **Role:** business and industry learning system for SIA Golden Greens Crop. This repository contains the founder curriculum, reading resources, commercial validation framework and 90-day learning plan.
+
+The following sections index the **12 other repositories** returned for the two connected accounts.
+
+---
+
 ## Start here — recommended reading order
 
 For someone who needs to understand the professional background, engineering approach and actual project evidence, use this order:

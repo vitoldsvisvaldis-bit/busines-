@@ -424,3 +424,28 @@ Target account
 Сначала установить, какую измеримую проблему клиента решает компания. Затем доказать, что клиент готов заплатить. После этого рассчитать стоимость, проверить обязательства и организовать повторяемое исполнение.
 
 Не начинать с технологии, для которой ещё не определён покупатель.
+
+
+## 10. Low-Friction Utility Business
+
+A fourth commercial hypothesis should be evaluated alongside Engineering & R&D services, proprietary technology and CEA production: small utility products that solve one clearly defined customer task with minimal effort.
+
+The principle is to sell the customer-facing outcome, not the internal engineering complexity. Candidate forms include calculators, logbooks, templates, checklists, small software utilities and compact monitoring devices.
+
+This is not automatically a mass-market or low-cost acquisition model. A low ticket price can be overwhelmed by customer acquisition, payment fees, support, refunds, updates and platform costs. A narrow professional segment may be more accessible than a broad consumer audience, but can have longer buying processes.
+
+### Initial candidate
+
+Greenhouse Cost Calculator is a candidate for a spreadsheet-first MVP. It should combine explicitly entered costs and saleable output, show cost per period and cost per saleable kg, expose formulas and assumptions, and clearly identify missing or excluded cost categories.
+
+It must not claim to be a complete accounting result or guarantee profitability. Verify all calculations independently before external use.
+
+### Commercial boundaries
+
+- A simple utility may create an accessible first purchase, but does not automatically generate engineering-service leads.
+- Engineering services remain a separate, qualified offer with their own scope, proof, price and acceptance criteria.
+- Consumer psychology is used to understand buyer needs and remove friction, not to manufacture fear, shame, scarcity or dependency.
+- Hormonal and neurochemical explanations must not be used as deterministic sales claims.
+- Demand, price, retention and acquisition economics remain unverified until tested with real users and real payment behaviour.
+
+See [Low-Friction Utility Business](low-friction-utility-business.md), [Consumer Psychology and Ethical Design](consumer-psychology-ethical-design.md) and [Product Validation Plan](low-friction-product-validation.md).

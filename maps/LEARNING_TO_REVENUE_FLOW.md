@@ -28,3 +28,18 @@ flowchart TD
 - **G7 — Payment evidence:** cash has actually been received and reconciled.
 
 No later gate is assumed from an earlier one. A completed study is not demand; a proposal is not a contract; an invoice is not payment.
+
+
+## Buyer psychology and product friction
+
+Customer discovery should identify the buyer's real context, recent problem events, current workaround, costs and decision process. Consumer psychology and behavioural economics can help formulate hypotheses about motivation, perceived risk, trust, convenience and decision friction. These hypotheses must be tested against observed behaviour and payment evidence.
+
+The behavioural layer informs:
+- how the problem and value proposition are expressed;
+- which steps and inputs can be simplified;
+- what uncertainty and limitations must be disclosed;
+- how usability, completion and paid conversion are measured.
+
+It does not replace G1 problem evidence, G2 buyer evidence, G3 technical evidence or G4 economic evidence. Emotional resonance, clicks and positive feedback are not substitutes for a real buyer, a verified result or payment.
+
+Applied references: [Consumer Psychology and Ethical Design](../docs/consumer-psychology-ethical-design.md) · [Low-Friction Utility Business](../docs/low-friction-utility-business.md) · [Product Validation Plan](../docs/low-friction-product-validation.md).

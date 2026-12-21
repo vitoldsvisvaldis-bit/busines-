@@ -449,3 +449,14 @@ It must not claim to be a complete accounting result or guarantee profitability.
 - Demand, price, retention and acquisition economics remain unverified until tested with real users and real payment behaviour.
 
 See [Low-Friction Utility Business](low-friction-utility-business.md), [Consumer Psychology and Ethical Design](consumer-psychology-ethical-design.md) and [Product Validation Plan](low-friction-product-validation.md).
+
+ 
+## 11. Customer Acquisition & Growth Intelligence
+
+A website and an automated demand-discovery process are an additional commercial capability, not a separate guarantee of revenue.
+
+The website should provide a clear buyer journey, real proof, a relevant product or service page, a useful demonstration and a measurable next step. The acquisition system should discover public or properly obtained company-level demand signals, classify them against a defined ICP, prioritise opportunities using explainable rules, route them through human review and maintain source, permission and opt-out records.
+
+Start manually with one segment and one offer. Automate only repetitive, permitted and measurable steps after establishing a baseline. Do not use fake personas, hidden sponsorships, harvested personal contact lists, private-profile scraping or unsolicited-message automation.
+
+See [Website & Conversion System](website-and-conversion-system.md) and [Customer Acquisition & Growth Intelligence](customer-acquisition-engine.md).

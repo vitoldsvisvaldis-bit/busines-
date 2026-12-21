@@ -45,6 +45,20 @@
 
 Направление A может требовать меньше первоначального капитала, чем строительство производства, но это **гипотеза для проверки**, а не подтверждённое преимущество или гарантия спроса. Направление B требует проверки продукта, производства, безопасности и применимых требований. Направление C требует расчёта производственной экономики и подтверждения каналов реализации.
 
+## Knowledge architecture
+
+The repository now separates **business domains**, **industry sectors** and **cross-cutting topics**, with registries and project/application maps.
+
+- [Architecture overview](architecture/README.md)
+- [Business domains](domains/README.md)
+- [Industry map](industries/README.md)
+- [Topic catalogue](topics/README.md)
+- [Cross-domain maps](maps/README.md)
+- [Project and asset portfolio](portfolio/README.md)
+- [Machine-readable registries](registries/README.md)
+- [Reusable research templates](templates/README.md)
+- [Governance and evidence rules](governance/KNOWLEDGE_MODEL.md)
+
 ## 4. Структура репозитория
 
 - [Навигация по GitHub-проектам](navigation/README.md) — индекс профессионального профиля и проектов в двух подключённых GitHub-аккаунтах; указаны назначение репозиториев, точки входа, видимость и ограничения доказательств.

@@ -114,3 +114,38 @@ Every topic should answer:
 4. Which calculation, interview, test or document demonstrates understanding?
 5. Which company or project decision can use the result?
 6. What remains uncertain?
+
+
+## SEO, SMM and marketing execution
+
+- TOP-058 Technical SEO and Search Console
+- TOP-059 Local SEO and Business Listings
+- TOP-060 Social Media Strategy and Community Management
+- TOP-061 Paid Media and Performance Marketing
+- TOP-062 Conversion Rate Optimisation and Landing-Page Testing
+- TOP-063 Editorial Operations and Content Repurposing
+- TOP-079 Web Analytics, Attribution and Consent-Aware Tagging
+- TOP-080 Brand Architecture and Portfolio Focus
+
+## Commerce, supply chain and customer operations
+
+- TOP-064 E-commerce Platform and Marketplace Operations
+- TOP-065 Retail Category and Merchandising Management
+- TOP-066 Inventory Forecasting and Replenishment
+- TOP-067 Logistics, Fulfilment and Cold Chain
+- TOP-068 Customer Support, Returns and Retention
+- TOP-077 Retail Working Capital, Stock Turn and Shrinkage
+- TOP-078 Supplier Terms and Distribution Margin Management
+
+## Food, agricultural inputs and product market access
+
+- TOP-069 Food Safety, HACCP and Traceability
+- TOP-070 Food Product Labelling, Allergens and Claims
+- TOP-071 Recipe Development, Shelf-life and Batch Costing
+- TOP-072 Mobile Catering and Food Truck Operations
+- TOP-073 Seed Certification and Propagation-Material Market Access
+- TOP-074 Fertilising-Product Classification and Market Access
+- TOP-075 Plant Protection Product Authorisation and Distribution
+- TOP-076 Food Supplement and Functional Beverage Classification
+
+All new topics are learning requirements, not completed training. See the [machine-readable topic register](../registries/TOPIC_REGISTER.csv).

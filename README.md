@@ -166,3 +166,14 @@ The repository now separates **business domains**, **industry sectors** and **cr
 ---
 
 **Первый учебный этап:** пройти разделы 1–5 учебной программы, одновременно провести исследование рынка и построить базовую финансовую модель. Не начинать с покупки оборудования или написания большого бизнес-плана без проверки покупателя и экономики.
+
+
+## Дополнительная коммерческая архитектура
+
+- [SEO, SMM & Demand Generation Playbook](docs/seo-smm-playbook.md) — сайт, SEO, локальное продвижение, контент, социальные каналы, платные кампании, аналитика и повторные продажи.
+- [Business Opportunity Portfolio](docs/business-opportunity-portfolio.md) — бизнес-гипотезы: ягоды, варенье, фудтрак, software/hardware retail, учебные продукты, семена, хлебопечение, агрохимия, добавки и напитки.
+- [Business Capability Gap Map](docs/business-capability-gap-map.md) — недостающие функции, уровни зрелости, процессы и доказательства компетенций.
+- [Industry & Product Regulatory Map](docs/industry-regulatory-map.md) — первичная классификация food, seeds, fertilizers, plant protection products, supplements and beverages.
+- [Business Model Research Template](templates/BUSINESS_MODEL_RESEARCH.md) — единая форма анализа конкретной идеи.
+
+Это исследовательский портфель, а не утверждение, что GGC уже работает в этих секторах, имеет разрешения, подтверждённый спрос, поставщиков или прибыльную экономику.

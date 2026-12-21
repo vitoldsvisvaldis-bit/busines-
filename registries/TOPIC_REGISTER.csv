@@ -56,3 +56,26 @@ TOP-054,"Public Buying Signals and Account-Level Lead Scoring",DOM-004,"IND-001;
 TOP-055,"Marketing Automation and CRM Orchestration",DOM-015,"IND-003;IND-006;IND-007","CRM workflow map with state transitions and audit events","TOP-041;TOP-042;TOP-054",NOT_STARTED
 TOP-056,"Privacy Consent and Direct Marketing Controls",DOM-009,"ALL","Channel-permission matrix suppression workflow and data-source record","TOP-038",NOT_STARTED
 TOP-057,"Growth Experimentation and Marketing Attribution",DOM-015,"IND-003;IND-006;IND-007","Acquisition experiment report with qualified conversion and CAC","TOP-041;TOP-054;TOP-055;TOP-056",NOT_STARTED
+TOP-058,"Technical SEO and Search Console",DOM-005,"IND-006;IND-007;IND-012;IND-017","Technical SEO baseline and search-performance report","TOP-052;TOP-053",NOT_STARTED
+TOP-059,"Local SEO and Business Listings",DOM-005,"IND-009;IND-011;IND-012","Verified local profile and local-search experiment","TOP-058",NOT_STARTED
+TOP-060,"Social Media Strategy and Community Management",DOM-005,"IND-001;IND-002;IND-009;IND-011;IND-012;IND-016;IND-017","Channel strategy and content experiment log","TOP-008;TOP-046",NOT_STARTED
+TOP-061,"Paid Media and Performance Marketing",DOM-005,"IND-006;IND-007;IND-009;IND-011;IND-012;IND-016;IND-017","Capped campaign test and CAC/contribution report","TOP-041;TOP-052;TOP-056",NOT_STARTED
+TOP-062,"Conversion Rate Optimisation and Landing-Page Testing",DOM-005,"IND-006;IND-007;IND-011;IND-012;IND-016;IND-017","Landing-page experiment with defined conversion event","TOP-052;TOP-041",NOT_STARTED
+TOP-063,"Editorial Operations and Content Repurposing",DOM-005,"IND-001;IND-003;IND-006;IND-007;IND-009;IND-017","Editorial calendar and sourced content workflow","TOP-009;TOP-060",NOT_STARTED
+TOP-064,"E-commerce Platform and Marketplace Operations",DOM-019,"IND-006;IND-009;IND-011;IND-012;IND-013;IND-014;IND-016;IND-017","Channel economics and order-to-cash workflow","TOP-013;TOP-024;TOP-052",NOT_STARTED
+TOP-065,"Retail Category and Merchandising Management",DOM-019,"IND-009;IND-011;IND-012;IND-013;IND-014;IND-016","Category, SKU and assortment plan","TOP-002;TOP-064",NOT_STARTED
+TOP-066,"Inventory Forecasting and Replenishment",DOM-017,"IND-001;IND-002;IND-009;IND-011;IND-012;IND-013;IND-014;IND-016","Stock forecast, reorder point and inventory policy","TOP-024;TOP-023",NOT_STARTED
+TOP-067,"Logistics Fulfilment and Cold Chain",DOM-017,"IND-002;IND-009;IND-011;IND-012;IND-013;IND-016","Logistics map, storage controls and fulfilment cost model","TOP-066;TOP-033",NOT_STARTED
+TOP-068,"Customer Support Returns and Retention",DOM-018,"IND-006;IND-007;IND-009;IND-011;IND-012;IND-016;IND-017","Support, return and retention workflow with service KPIs","TOP-042;TOP-010",NOT_STARTED
+TOP-069,"Food Safety HACCP and Traceability",DOM-009,"IND-002;IND-009;IND-011;IND-016","Food-safety hazard map and traceability procedure","TOP-033;TOP-026",NOT_STARTED
+TOP-070,"Food Product Labelling Allergens and Claims",DOM-009,"IND-002;IND-009;IND-011;IND-016","Reviewed label and product-information checklist","TOP-069;TOP-033",NOT_STARTED
+TOP-071,"Recipe Development Shelf-life and Batch Costing",DOM-007,"IND-002;IND-009;IND-011;IND-016","Standard recipe, batch yield, shelf-life evidence and cost sheet","TOP-070;TOP-016",NOT_STARTED
+TOP-072,"Mobile Catering and Food Truck Operations",DOM-007,"IND-009;IND-011","Mobile food operating plan and service-window economics","TOP-069;TOP-071;TOP-016",NOT_STARTED
+TOP-073,"Seed Certification and Propagation-Material Market Access",DOM-009,"IND-002;IND-013","Species-specific seed/propagation regulatory applicability record","TOP-034;TOP-025",NOT_STARTED
+TOP-074,"Fertilising-Product Classification and Market Access",DOM-009,"IND-001;IND-002;IND-003;IND-014","Product-category and Latvian/EU market-route assessment","TOP-034;TOP-028",NOT_STARTED
+TOP-075,"Plant Protection Product Authorisation and Distribution",DOM-009,"IND-002;IND-014;IND-015","Product and operator authorisation verification record","TOP-034;TOP-025",NOT_STARTED
+TOP-076,"Food Supplement and Functional Beverage Classification",DOM-009,"IND-009;IND-016","Classification, ingredient, label and claims review","TOP-070;TOP-034",NOT_STARTED
+TOP-077,"Retail Working Capital Stock Turn and Shrinkage",DOM-003,"IND-009;IND-011;IND-012;IND-013;IND-014;IND-016","SKU-level stock-turn and working-capital model","TOP-066;TOP-016",NOT_STARTED
+TOP-078,"Supplier Terms and Distribution Margin Management",DOM-008,"IND-003;IND-005;IND-009;IND-012;IND-013;IND-014;IND-015;IND-016","Supplier/dealer terms and landed-margin model","TOP-025;TOP-077",NOT_STARTED
+TOP-079,"Web Analytics Attribution and Consent-Aware Tagging",DOM-015,"IND-006;IND-007;IND-011;IND-012;IND-016;IND-017","Event taxonomy, attribution rules and privacy review","TOP-041;TOP-056;TOP-058",NOT_STARTED
+TOP-080,"Brand Architecture and Portfolio Focus",DOM-001,"IND-001;IND-002;IND-006;IND-009;IND-011;IND-012;IND-016;IND-017","Brand and offer architecture with portfolio decisions","TOP-006;TOP-008",NOT_STARTED

@@ -9,3 +9,10 @@ IND-007,Engineering & Systems Integration Services,HIGH,MAPPED,industries/07-eng
 IND-008,Cybersecurity & Security Research,ADJACENT_SEPARATE,MAPPED,industries/08-cybersecurity-security-research/README.md
 IND-009,Food Production Processing & Supply Chain,CONDITIONAL,MAPPED,industries/09-food-production-processing-supply-chain/README.md
 IND-010,Research Innovation & Education Ecosystem,HIGH_PARTNER,MAPPED,industries/10-research-innovation-ecosystem/README.md
+IND-011,Food Service Catering & Mobile Catering,CONDITIONAL,MAPPED,industries/11-food-service-mobile-catering/README.md
+IND-012,Retail E-commerce & Wholesale Distribution,CONDITIONAL,MAPPED,industries/12-retail-ecommerce-wholesale-distribution/README.md
+IND-013,Seeds & Plant Propagation Material,CONDITIONAL,MAPPED,industries/13-seeds-and-plant-propagation-material/README.md
+IND-014,Fertilizers Biostimulants & Agricultural Inputs,CONDITIONAL,MAPPED,industries/14-fertilizers-biostimulants-agricultural-inputs/README.md
+IND-015,Plant Protection Products & Crop Protection,CONDITIONAL_HIGH_COMPLIANCE,MAPPED,industries/15-plant-protection-products-crop-protection/README.md
+IND-016,Functional Food Dietary Supplements & Beverages,CONDITIONAL,MAPPED,industries/16-functional-food-supplements-beverages/README.md
+IND-017,Education Products Publishing & Digital Learning,ADJACENT,MAPPED,industries/17-education-publishing-digital-learning/README.md

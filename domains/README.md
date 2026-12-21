@@ -21,6 +21,10 @@ Domains are **business and management disciplines**. They are distinct from indu
 | DOM-015 | [Data, Analytics & Digital Systems](15-data-analytics-digital-systems/README.md) | P1 | Make commercial and operational decisions from consistent, observable and controlled data. |
 | DOM-016 | [Risk, Quality & Reliability](16-risk-quality-reliability/README.md) | P1 | Protect the company and customer by identifying uncertainty, controlling failure and verifying outcomes. |
 
+| DOM-017 | [Supply Chain, Logistics & Inventory](17-supply-chain-logistics-inventory/README.md) | P1 | Control purchasing, stock, warehousing, fulfilment and product movement. |
+| DOM-018 | [Customer Experience, Service & Retention](18-customer-experience-service-retention/README.md) | P1 | Manage orders, support, complaints, returns, service quality and repeat business. |
+| DOM-019 | [Retail & E-commerce Operations](19-retail-ecommerce-operations/README.md) | P1 / CONDITIONAL | Operate catalogues, SKU data, online checkout, marketplaces, payment and fulfilment. |
+
 ## Learning order
 - **P0:** Market Intelligence, Marketing, Sales, Economics, Finance/Accounting/Tax, Strategy and Legal/Compliance.
 - **P1:** Operations, Procurement, R&D, Product/IP, Project Management, Data and Risk/Quality.
@@ -29,3 +33,6 @@ Domains are **business and management disciplines**. They are distinct from indu
 The priority does not postpone statutory obligations. Verify applicable tax and regulatory requirements before the activity that triggers them.
 
 Each domain page includes scope, topics, application to Golden Greens Crop, expected artifacts, dependencies and boundaries. A topic may be referenced in multiple domains but has one primary record in `topics/`.
+
+
+The three additional domains are mapped learning requirements, not verified company capabilities. Activate them according to the selected business model.

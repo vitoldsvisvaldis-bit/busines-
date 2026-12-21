@@ -15,6 +15,14 @@ Industries describe the **external economic sectors and value chains** in which 
 | IND-009 | [Food Production, Processing & Supply Chain](09-food-production-processing-supply-chain/README.md) | CONDITIONAL | Understand the downstream business and compliance environment if the company grows, packs, stores, processes or distributes food. |
 | IND-010 | [Research, Innovation & Education Ecosystem](10-research-innovation-ecosystem/README.md) | HIGH / PARTNER | Study the institutions, funding channels and collaborative structures that support applied research and technology development. |
 
+| IND-011 | [Food Service, Catering & Mobile Catering](11-food-service-mobile-catering/README.md) | CONDITIONAL | Prepared food, takeaway, food trucks, events and mobile catering operations. |
+| IND-012 | [Retail, E-commerce & Wholesale Distribution](12-retail-ecommerce-wholesale-distribution/README.md) | CONDITIONAL | Product resale, specialist shops, marketplaces, wholesale and direct e-commerce. |
+| IND-013 | [Seeds & Plant Propagation Material](13-seeds-and-plant-propagation-material/README.md) | CONDITIONAL | Seed varieties, lots, propagation material, certification and distribution. |
+| IND-014 | [Fertilizers, Biostimulants & Agricultural Inputs](14-fertilizers-biostimulants-agricultural-inputs/README.md) | CONDITIONAL / TECHNICAL ADJACENCY | Fertilising products, substrates, biostimulants, import, distribution and manufacture. |
+| IND-015 | [Plant Protection Products & Crop Protection](15-plant-protection-products-crop-protection/README.md) | CONDITIONAL / HIGH COMPLIANCE | Authorised crop-protection product market and distribution controls. |
+| IND-016 | [Functional Food, Dietary Supplements & Beverages](16-functional-food-supplements-beverages/README.md) | CONDITIONAL | Isotonic/functional beverages and human-consumption supplements. |
+| IND-017 | [Education Products, Publishing & Digital Learning](17-education-publishing-digital-learning/README.md) | ADJACENT | Manuals, templates, courses, digital learning products and institutional licences. |
+
 ## How to study an industry
 1. Value chain: inputs → design/production → integration → operation → distribution/service.
 2. Buyer map: user, technical evaluator, budget owner, procurement and final decision-maker.
@@ -25,3 +33,6 @@ Industries describe the **external economic sectors and value chains** in which 
 7. Opportunity hypotheses: buyer problems that can be solved with evidenced capabilities.
 
 This taxonomy is a research map, not proof of market demand, commercial presence or regulatory authorization.
+
+
+The original ten sectors remain the core/adjacent map. IND-011 to IND-017 are conditional or adjacent research contexts, not current GGC operations or market validation.

@@ -15,3 +15,6 @@ DOM-013,Export & International Trade,P2,MAPPED,domains/13-export-international-t
 DOM-014,People & Organization,P2,MAPPED,domains/14-people-organization/README.md
 DOM-015,Data Analytics & Digital Systems,P1,MAPPED,domains/15-data-analytics-digital-systems/README.md
 DOM-016,Risk Quality & Reliability,P1,MAPPED,domains/16-risk-quality-reliability/README.md
+DOM-017,Supply Chain Logistics & Inventory,P1,MAPPED,domains/17-supply-chain-logistics-inventory/README.md
+DOM-018,Customer Experience Service & Retention,P1,MAPPED,domains/18-customer-experience-service-retention/README.md
+DOM-019,Retail & E-commerce Operations,P1_CONDITIONAL,MAPPED,domains/19-retail-ecommerce-operations/README.md

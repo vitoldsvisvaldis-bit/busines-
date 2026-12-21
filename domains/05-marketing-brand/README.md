@@ -61,3 +61,12 @@ Study these concepts as research frameworks, not as deterministic explanations o
 - [Low-Friction Product Validation Plan](../../docs/low-friction-product-validation.md)
 
 This material does not replace customer discovery, legal review or product-specific validation.
+
+
+## SEO, SMM and growth operations
+
+Study technical and on-page SEO, search-intent mapping, local SEO, useful content, social/community distribution, paid media, conversion optimisation, analytics, email permission and platform disclosures.
+
+Build one buyer-specific offer and measure qualified outcomes. Do not operate every channel by default and do not treat platform algorithms as stable or fully observable specifications.
+
+Applied guide: [SEO, SMM & Demand Generation Playbook](../../docs/seo-smm-playbook.md). For lead discovery and CRM orchestration, see [Customer Acquisition & Growth Intelligence](../../docs/customer-acquisition-engine.md).

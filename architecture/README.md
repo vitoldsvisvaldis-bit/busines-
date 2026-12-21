@@ -27,7 +27,7 @@ maps/           cross-links between domains, industries, topics and projects
 registries/     stable IDs and machine-readable metadata
 templates/      repeatable research and decision records
 navigation/     GitHub accounts and repository navigation
-docs/           founder curriculum, commercial model, resources and 90-day plan
+docs/           founder curriculum, commercial models, consumer-behaviour research, product validation, resources and 90-day plan
 ```
 
 ## Classification sequence
@@ -55,4 +55,7 @@ A mapped topic is not necessarily learned. A completed study note is not proof o
 Initially, all knowledge lives here. A dedicated repository is created only when the domain has stable scope, substantial material, independent lifecycle needs and clear interfaces. When extracted, the new repository becomes canonical; this hub retains links and metadata, not duplicate documents. See [policy](../governance/DOMAIN_EXTRACTION_POLICY.md).
 
 ## Start here
+
+Applied commercial strategy: [Low-Friction Utility Business](../docs/low-friction-utility-business.md) · [Consumer Psychology & Ethical Design](../docs/consumer-psychology-ethical-design.md) · [Product Validation Plan](../docs/low-friction-product-validation.md).
+
 [Domains](../domains/README.md) · [Industries](../industries/README.md) · [Topics](../topics/README.md) · [Maps](../maps/README.md) · [Portfolio](../portfolio/README.md) · [Learning curriculum](../docs/learning-curriculum.md) · [Sources](../docs/resources.md).

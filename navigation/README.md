@@ -9,6 +9,15 @@
 
 > **Access note:** Private repositories are linked for navigation but remain private. A link does not grant access. Do not copy private source material into this public repository.
 
+## Knowledge and business architecture
+
+This repository is also the central knowledge hub for the business-learning system:
+- [Architecture overview](../architecture/README.md)
+- [Business domains](../domains/README.md)
+- [Industry sectors](../industries/README.md)
+- [Topic catalogue](../topics/README.md)
+- [Project commercialization map](../maps/PROJECT_COMMERCIALIZATION_MAP.md)
+
 ## Current repository
 
 - **[vitoldsvisvaldis-bit/busines-](https://github.com/vitoldsvisvaldis-bit/busines-)**

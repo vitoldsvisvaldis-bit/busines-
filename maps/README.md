@@ -16,3 +16,11 @@ Update maps only when the underlying domain, industry, topic or project register
 - [Low-Friction Product Validation Plan](../docs/low-friction-product-validation.md)
 
 These documents inform customer research and offer design; they do not replace the evidence gates in the commercialization flow.
+
+
+## Website and customer acquisition
+
+- [Website & Conversion System](../docs/website-and-conversion-system.md)
+- [Customer Acquisition & Growth Intelligence](../docs/customer-acquisition-engine.md)
+
+These are proposed methods and target architecture; they do not represent an implemented website or automated lead-generation system.

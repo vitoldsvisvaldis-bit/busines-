@@ -207,3 +207,16 @@
 - **Steve Krug — Don't Make Me Think.** Practical introduction to reducing avoidable interface friction.
 
 Do not turn behavioural findings into simplistic “hormone hacks”. Research results are context-dependent and are not proof of demand for any GGC product.
+
+
+## 11. Website, search and direct-marketing controls
+
+- **Google Search Central — SEO Starter Guide.** Official guidance on crawlability, useful content, page titles, links, sitemaps and Search Console. It explicitly rejects guaranteed-ranking shortcuts. [Documentation](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
+- **Latvia — Law on Information Society Services.** Review Sections 4, 8 and 9 for provider information and commercial communication requirements, including channel-specific provisions. [Likumi.lv](https://likumi.lv/ta/en/id/96619-law-on-information-society-services).
+- **Latvia — Advertising Law.** General framework for advertising and fair commercial communication. [Likumi.lv](https://likumi.lv/ta/en/id/163-advertising-law).
+- **Latvia State Data Inspectorate (DVI) — advice on customer data for direct marketing.** Explains the need to identify a lawful basis and separately consider rules for email, telephone and SMS communication. [DVI](https://www.dvi.gov.lv/lv/jaunums/karlis-datins-padomi-klienta-datu-izmantosanai-lai-izveidotu-uznemuma-tiesa-mārketinga-kampanju).
+- **DVI — Rights of the data subject.** Includes the right to object to direct marketing and related processing. [DVI](https://www.dvi.gov.lv/en/rights-data-subject).
+- **EU — GDPR, Regulation 2016/679.** Relevant provisions include principles and lawful basis, transparency, the right to object to direct marketing and profiling related to direct marketing. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/).
+- **EU — Digital Services Act, Regulation 2022/2065.** Articles 25–26 address specified online-platform interface manipulation and advertising transparency within the Regulation's scope. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng/).
+
+The GDPR lawful basis for processing personal data is not automatically permission to use every communication channel. Verify the applicable Latvian and EU rules for the specific recipients, channel and campaign before launch. This repository is a learning resource, not legal advice.

@@ -23,3 +23,12 @@ For each topic: read a recognized textbook or primary source, explain the concep
 Use the [topic catalogue](../../topics/README.md), [learning note template](../../templates/LEARNING_NOTE.md), [source record template](../../templates/SOURCE_RECORD.md) and [evidence policy](../../governance/EVIDENCE_AND_SOURCE_POLICY.md).
 
 **Next action:** choose one high-priority topic, define its applied question for the company and create a dated learning note.
+
+
+## Website, advertising and direct-marketing controls
+
+Study provider disclosure, recognisable commercial communication, channel-specific direct-marketing rules, consent records, the right to object, suppression and retention. Keep GDPR lawful-basis assessment separate from permission to use a particular communication channel.
+
+Applied reference: [Customer Acquisition & Growth Intelligence](../../docs/customer-acquisition-engine.md) and [Website & Conversion System](../../docs/website-and-conversion-system.md).
+
+This is a research topic. It does not establish a legal conclusion for a specific campaign or recipient category.

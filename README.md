@@ -65,6 +65,9 @@ The repository now separates **business domains**, **industry sectors** and **cr
 - [Учебная программа](docs/learning-curriculum.md) — дисциплины, темы, результаты обучения и порядок освоения.
 - [План первых 90 дней](docs/90-day-plan.md) — последовательность учебных и коммерческих действий.
 - [Коммерческая модель компании](docs/commercial-model.md) — сегменты клиентов, интервью, предложения, ценообразование и unit economics.
+- [Low-Friction Utility Business](docs/low-friction-utility-business.md) — стратегия простых утилитарных продуктов и упаковки инженерной сложности в понятный результат.
+- [Consumer Psychology & Ethical Design](docs/consumer-psychology-ethical-design.md) — поведенческая экономика, эмоции, мотивация, когнитивная нагрузка, нейробиологические ограничения и этичный UX.
+- [Low-Friction Product Validation](docs/low-friction-product-validation.md) — поэтапная проверка Greenhouse Cost Calculator и других продуктовых гипотез.
 - [Книги и официальные источники](docs/resources.md) — литература, статистика, право, налоги, закупки и отраслевые материалы.
 
 ## 5. Приоритеты обучения

@@ -13,6 +13,10 @@ Topics are the smallest reusable learning and research units. A topic can apply 
 - Buying Committee and Decision Process
 - Demand Evidence and Willingness to Pay
 
+### Demand signals and account intelligence
+- Public Buying Signals and Intent Research
+- Account-Level Lead Qualification and Scoring
+
 ### Business and commercial
 - Business Model Canvas
 - Value Proposition and Jobs To Be Done
@@ -25,6 +29,13 @@ Topics are the smallest reusable learning and research units. A topic can apply 
 - Channel and Partner Strategy
 - Brand Architecture and Technical Content Marketing
 - SEO, Website Conversion and Analytics
+
+### Website, growth and marketing operations
+- Website Information Architecture and Conversion Design
+- SEO, Search Intent and Content Distribution
+- Marketing Automation and CRM Orchestration
+- Privacy, Consent and Direct Marketing Controls
+- Growth Experimentation and Marketing Attribution
 
 ### Economics and finance
 - Supply, Demand and Elasticity
@@ -85,6 +96,7 @@ Topics are the smallest reusable learning and research units. A topic can apply 
 - **Tendering:** Procurement Map → Selection Criteria → Qualification Evidence → Bid/No-bid → Tender Price → Contract Delivery.
 
 - **Low-friction utility product:** Consumer Behaviour → Buyer Problem → Value Proposition → UX / Cognitive Load → Minimal Utility MVP → Verification → Paid Test → CAC / Contribution / Retention review.
+- **Website and customer acquisition:** ICP → Search/Buying Signal → Website / Landing Page → Useful Content or Utility → Enquiry → Channel Permission Check → CRM Qualification → Human-approved Follow-up → Proposal / Payment → Attribution review.
 
 ## Topic status
 

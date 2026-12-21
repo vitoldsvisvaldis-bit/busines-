@@ -7,3 +7,12 @@ Maps are the integration layer between business disciplines, industries, topics 
 - [Learning → Evidence → Revenue Flow](LEARNING_TO_REVENUE_FLOW.md)
 
 Update maps only when the underlying domain, industry, topic or project register changes.
+
+
+## Applied commercialization research
+
+- [Consumer Psychology and Ethical Design](../docs/consumer-psychology-ethical-design.md)
+- [Low-Friction Utility Business](../docs/low-friction-utility-business.md)
+- [Low-Friction Product Validation Plan](../docs/low-friction-product-validation.md)
+
+These documents inform customer research and offer design; they do not replace the evidence gates in the commercialization flow.

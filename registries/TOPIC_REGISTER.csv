@@ -1,0 +1,46 @@
+id,name,primary_domain,industry_ids,expected_artifact,prerequisites,status
+TOP-001,"Customer Discovery",DOM-004,"IND-001;IND-003;IND-007","Interview log and problem evidence","DOM-006",NOT_STARTED
+TOP-002,"ICP and Buyer Segmentation",DOM-004,"IND-001;IND-003;IND-007;IND-008","ICP and buyer-role map","TOP-001",NOT_STARTED
+TOP-003,"TAM SAM SOM",DOM-004,"IND-001;IND-002;IND-003;IND-006","Market sizing with assumptions","TOP-002",NOT_STARTED
+TOP-004,"Competitor and Substitute Analysis",DOM-004,"IND-001;IND-003;IND-004;IND-007","Competitor matrix","TOP-002",NOT_STARTED
+TOP-005,"Value Chain Analysis",DOM-004,"IND-001;IND-002;IND-003;IND-009","Industry value-chain diagram","TOP-002",NOT_STARTED
+TOP-006,"Business Model Canvas",DOM-001,"IND-001;IND-003;IND-007","Business Model Canvas","TOP-001",NOT_STARTED
+TOP-007,"Value Proposition and Jobs To Be Done",DOM-005,"IND-001;IND-003;IND-007","Value proposition statement","TOP-001",NOT_STARTED
+TOP-008,"Positioning and Differentiation",DOM-005,"IND-001;IND-003;IND-007","Positioning and message map","TOP-004;TOP-007",NOT_STARTED
+TOP-009,"Technical Content Marketing and SEO",DOM-005,"IND-003;IND-004;IND-005;IND-007","Content and search experiment","TOP-008",NOT_STARTED
+TOP-010,"B2B Sales Pipeline",DOM-006,"IND-001;IND-003;IND-007;IND-010","CRM pipeline","TOP-001;TOP-007",NOT_STARTED
+TOP-011,"Consultative Selling and Negotiation",DOM-006,"IND-003;IND-004;IND-007;IND-010","Discovery and negotiation record","TOP-010",NOT_STARTED
+TOP-012,"Proposal and Statement of Work",DOM-012,"IND-003;IND-004;IND-007","Scoped proposal and acceptance criteria","TOP-011",NOT_STARTED
+TOP-013,"Value-based Pricing",DOM-006,"IND-003;IND-007","Pricing analysis","TOP-007;TOP-018",NOT_STARTED
+TOP-014,"Supply Demand and Elasticity",DOM-002,"IND-001;IND-002;IND-003;IND-009","Market economics note","TOP-005",NOT_STARTED
+TOP-015,"Cost Classification",DOM-003,"IND-001;IND-003;IND-007","Direct/indirect and fixed/variable cost model","TOP-014",NOT_STARTED
+TOP-016,"Unit Economics",DOM-003,"IND-001;IND-003;IND-007","Unit economics spreadsheet","TOP-015;TOP-018",NOT_STARTED
+TOP-017,"Contribution Margin and Break-even",DOM-003,"IND-001;IND-003;IND-007","Break-even model","TOP-016",NOT_STARTED
+TOP-018,"CAPEX OPEX and Depreciation",DOM-003,"IND-001;IND-003;IND-004;IND-005","Investment and lifecycle cost model","TOP-015",NOT_STARTED
+TOP-019,"P&L Balance Sheet and Cash Flow",DOM-003,"ALL","Monthly management pack","TOP-015",NOT_STARTED
+TOP-020,"Working Capital and Cash Runway",DOM-003,"IND-001;IND-003;IND-007;IND-009","Cash forecast","TOP-019",NOT_STARTED
+TOP-021,"CEA Crop Economics",DOM-002,"IND-001;IND-002;IND-009","Crop unit economics","TOP-015;TOP-016",NOT_STARTED
+TOP-022,"Energy and Resource Economics",DOM-002,"IND-001;IND-002;IND-004","Resource cost and sensitivity model","TOP-021",NOT_STARTED
+TOP-023,"Process Mapping and Capacity Planning",DOM-007,"IND-001;IND-003;IND-004;IND-007;IND-009","Process and capacity map","TOP-016",NOT_STARTED
+TOP-024,"BOM COGS and Inventory",DOM-007,"IND-003;IND-004;IND-005;IND-009","BOM and costed inventory model","TOP-015",NOT_STARTED
+TOP-025,"Supplier Qualification and Lead Time",DOM-008,"IND-001;IND-003;IND-004;IND-005","Supplier register","TOP-024",NOT_STARTED
+TOP-026,"Quality and Nonconformity",DOM-016,"IND-001;IND-003;IND-004;IND-005;IND-009","Quality plan and NCR","TOP-023",NOT_STARTED
+TOP-027,"Maintenance Reliability and Availability",DOM-016,"IND-001;IND-003;IND-004;IND-005","Maintenance and reliability plan","TOP-023",NOT_STARTED
+TOP-028,"Requirements Verification and Validation",DOM-010,"IND-003;IND-004;IND-005;IND-006","Requirements and test report","TOP-023",NOT_STARTED
+TOP-029,"Technology Readiness Level",DOM-010,"IND-003;IND-004;IND-005;IND-010","Evidence-based TRL assessment","TOP-028",NOT_STARTED
+TOP-030,"Product Lifecycle and Design for Manufacture",DOM-011,"IND-003;IND-004;IND-005","Product lifecycle and DFM review","TOP-024;TOP-028",NOT_STARTED
+TOP-031,"IP Ownership and Licensing",DOM-011,"IND-003;IND-005;IND-006;IND-007;IND-010","IP and licence register","TOP-030",NOT_STARTED
+TOP-032,"Latvian VAT and Corporate Tax",DOM-009,"ALL","Source-backed tax question register","TOP-019",NOT_STARTED
+TOP-033,"Food-chain Role and Traceability",DOM-009,"IND-001;IND-002;IND-009","Food-chain process and traceability map","TOP-021",NOT_STARTED
+TOP-034,"EU Product Classification and CE Applicability",DOM-009,"IND-003;IND-004;IND-005","Product regulatory applicability matrix","TOP-028;TOP-030",NOT_STARTED
+TOP-035,"Public Procurement Qualification",DOM-008,"IND-003;IND-004;IND-007;IND-010","Tender qualification checklist","TOP-012;TOP-031",NOT_STARTED
+TOP-036,"Grant Eligibility and Co-financing",DOM-010,"IND-003;IND-005;IND-010","Funding eligibility and cash-flow model","TOP-019;TOP-029",NOT_STARTED
+TOP-037,"Export of Services vs Goods",DOM-013,"IND-003;IND-006;IND-007;IND-009","Export classification checklist","TOP-010;TOP-032",NOT_STARTED
+TOP-038,"GDPR and Data Governance",DOM-009,"IND-004;IND-005;IND-006;IND-007;IND-008","Data inventory and applicability review","TOP-028",NOT_STARTED
+TOP-039,"Risk Assessment and Business Continuity",DOM-016,"ALL","Risk register and continuity plan","TOP-023",NOT_STARTED
+TOP-040,"Project Change Control and Acceptance",DOM-012,"IND-003;IND-004;IND-005;IND-007","Change log and acceptance record","TOP-012",NOT_STARTED
+TOP-041,"Marketing Analytics and Conversion",DOM-015,"IND-003;IND-006;IND-007","KPI definitions and experiment report","TOP-009",NOT_STARTED
+TOP-042,"CRM and Customer Data Quality",DOM-015,"IND-001;IND-003;IND-007","CRM field definitions and pipeline audit","TOP-010",NOT_STARTED
+TOP-043,"Operations KPI and OEE",DOM-007,"IND-001;IND-003;IND-004;IND-005","Operational KPI dictionary","TOP-023;TOP-026",NOT_STARTED
+TOP-044,"Cybersecurity and OT Risk",DOM-016,"IND-004;IND-005;IND-006;IND-008","Threat/risk review and mitigation plan","TOP-038;TOP-039",NOT_STARTED
+TOP-045,"Research Collaboration and IP Allocation",DOM-010,"IND-003;IND-010","R&D collaboration agreement checklist","TOP-031;TOP-036",NOT_STARTED

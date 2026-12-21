@@ -43,3 +43,14 @@ The behavioural layer informs:
 It does not replace G1 problem evidence, G2 buyer evidence, G3 technical evidence or G4 economic evidence. Emotional resonance, clicks and positive feedback are not substitutes for a real buyer, a verified result or payment.
 
 Applied references: [Consumer Psychology and Ethical Design](../docs/consumer-psychology-ethical-design.md) · [Low-Friction Utility Business](../docs/low-friction-utility-business.md) · [Product Validation Plan](../docs/low-friction-product-validation.md).
+
+
+## Demand discovery and automated acquisition
+
+The commercial acquisition path may start with a search query, public procurement notice, public company announcement, explicit service request, partner referral or voluntary interaction on the company website.
+
+The system should preserve source provenance, classify a company-level opportunity, explain its score, require human review, check channel permission independently and record the eventual commercial outcome.
+
+Website traffic, a social-media reaction or a lead score is not a qualified opportunity. A direct message is not permitted merely because a company or person's contact details are publicly visible.
+
+Applied references: [Website & Conversion System](../docs/website-and-conversion-system.md) · [Customer Acquisition & Growth Intelligence](../docs/customer-acquisition-engine.md).

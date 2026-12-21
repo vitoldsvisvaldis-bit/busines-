@@ -1,0 +1,17 @@
+id,name,priority,status,path
+DOM-001,Strategy & Governance,P0,MAPPED,domains/01-strategy-governance/README.md
+DOM-002,Economics,P0,MAPPED,domains/02-economics/README.md
+DOM-003,Finance Accounting & Tax,P0,MAPPED,domains/03-finance-accounting-tax/README.md
+DOM-004,Market Intelligence,P0,MAPPED,domains/04-market-intelligence/README.md
+DOM-005,Marketing & Brand,P0,MAPPED,domains/05-marketing-brand/README.md
+DOM-006,Sales & Business Development,P0,MAPPED,domains/06-sales-business-development/README.md
+DOM-007,Operations & Industrial Management,P1,MAPPED,domains/07-operations-industrial-management/README.md
+DOM-008,Procurement & Tendering,P1,MAPPED,domains/08-procurement-tendering/README.md
+DOM-009,Legal & Regulatory Compliance,P0,MAPPED,domains/09-legal-regulatory-compliance/README.md
+DOM-010,R&D Innovation & Funding,P1,MAPPED,domains/10-rnd-innovation-funding/README.md
+DOM-011,Product IP & Commercialization,P1,MAPPED,domains/11-product-ip-commercialization/README.md
+DOM-012,Project & Contract Management,P1,MAPPED,domains/12-project-contract-management/README.md
+DOM-013,Export & International Trade,P2,MAPPED,domains/13-export-international-trade/README.md
+DOM-014,People & Organization,P2,MAPPED,domains/14-people-organization/README.md
+DOM-015,Data Analytics & Digital Systems,P1,MAPPED,domains/15-data-analytics-digital-systems/README.md
+DOM-016,Risk Quality & Reliability,P1,MAPPED,domains/16-risk-quality-reliability/README.md

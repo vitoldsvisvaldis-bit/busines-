@@ -6,13 +6,13 @@
 Make a technically accurate offer discoverable and understandable to a defined buyer.
 
 ## Topics to study
-Marketing fundamentals; positioning and differentiation; brand architecture; value proposition and messaging; content marketing; website conversion; SEO and search intent; LinkedIn; email; analytics, attribution and CAC.
+Marketing fundamentals; positioning and differentiation; brand architecture; consumer behaviour; value proposition and messaging; website information architecture; conversion design; SEO and search intent; content distribution; social/community marketing; campaign transparency; analytics, attribution and CAC.
 
 ## Application to Golden Greens Crop
 Separate founder, company and project identities; create buyer-specific pages; measure qualified enquiries rather than vanity metrics.
 
 ## Required artifacts
-Positioning statement; message house; service page; content plan; channel experiment log.
+Positioning statement; message house; service page; website architecture; landing-page specification; content plan; channel experiment log; conversion report.
 
 ## Boundaries
 Followers, impressions and website visits are not revenue or evidence of buyer intent.
@@ -24,6 +24,12 @@ Use the [topic catalogue](../../topics/README.md), [learning note template](../.
 
 **Next action:** choose one high-priority topic, define its applied question for the company and create a dated learning note.
 
+
+## Website, content distribution and conversion
+
+Plan a clear buyer journey from search or referral to a useful page, verified evidence and a single appropriate next action. Use search-intent content, expert demonstrations, transparent founder-led posts, community participation and clearly identified commercial promotion. Measure qualified enquiries and paid outcomes, not reach alone.
+
+See [Website & Conversion System](../../docs/website-and-conversion-system.md) and [Customer Acquisition & Growth Intelligence](../../docs/customer-acquisition-engine.md).
 
 ## Consumer behaviour and low-friction product design
 

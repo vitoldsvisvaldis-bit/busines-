@@ -182,3 +182,28 @@
 | Decision impact | Как влияет на компанию |
 
 **Правило:** если источник не позволяет установить дату, применимость и методологию, не использовать его как единственную основу существенного решения.
+
+
+## 10. Consumer psychology, behavioural economics and ethical product design
+
+### Foundational research
+
+- **Daniel Kahneman and Amos Tversky — “Prospect Theory: An Analysis of Decision under Risk” (1979).** Foundational paper on reference points, certainty effects and framing in decisions under risk. [Paper](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf).
+- **Elizabeth A. Phelps, Karolina M. Lempert and Peter Sokol-Hessner — “Emotion and decision making: multiple modulatory neural circuits” (2014).** Review of how affective states and emotional reactions modulate subjective value and choice. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24905597/).
+- **Wolfram Schultz, Peter Dayan and P. Read Montague — “A neural substrate of prediction and reward” (1997).** Research on dopaminergic prediction-related signalling and reward learning; not evidence that dopamine is a simple pleasure switch. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9054347/).
+- **“Endogenous Oxytocin and Human Social Interactions: A Systematic Review and Meta-Analysis” (2023).** Illustrates the methodological and empirical complexity of linking oxytocin to human social behaviour. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11077008/).
+- **Stanford Behavior Design Lab — Fogg Behavior Model.** A practical model for examining motivation, ability and prompts in behaviour design. Treat it as a design framework, not a guarantee of conversion. [Stanford](https://behaviordesign.stanford.edu/resources/fogg-behavior-model).
+
+### Ethical UX and EU context
+
+- **Regulation (EU) 2022/2065 — Digital Services Act, Article 25.** Text concerning deceptive or manipulative design of online interfaces by providers of online platforms, subject to the Regulation's scope and qualifications. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng).
+- **European Commission — 2022 sweep on dark patterns.** Official summary of coordinated checks of retail websites and applications for selected manipulative design patterns. [European Commission](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/sweeps_en).
+
+### Applied reading
+
+- **Daniel Kahneman — Thinking, Fast and Slow.** Broad introduction to judgement and decision-making; use the primary research literature for detailed claims.
+- **Richard H. Thaler and Cass R. Sunstein — Nudge.** Introduction to choice architecture. Evaluate interventions for transparency, user autonomy and context.
+- **Don Norman — The Design of Everyday Things.** Human-centred design, affordances, feedback and usability.
+- **Steve Krug — Don't Make Me Think.** Practical introduction to reducing avoidable interface friction.
+
+Do not turn behavioural findings into simplistic “hormone hacks”. Research results are context-dependent and are not proof of demand for any GGC product.

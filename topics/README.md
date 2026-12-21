@@ -68,6 +68,14 @@ Topics are the smallest reusable learning and research units. A topic can apply 
 - IP Ownership, Licensing and Trade Secrets
 - GDPR Applicability and Data Governance
 
+### Consumer behaviour and low-friction products
+- Consumer Behaviour and Decision Processes
+- Behavioural Economics and Choice Architecture
+- Motivation, Emotion and Reward Learning
+- Cognitive Load and UX Psychology
+- Low-Friction Utility Product Design
+- Digital Product Unit Economics
+
 ## Prerequisite paths
 
 - **First revenue:** ICP → Customer Discovery → Value Proposition → Offer Scope → Pricing → B2B Pipeline → Contract & Acceptance → Cash Collection.
@@ -75,6 +83,8 @@ Topics are the smallest reusable learning and research units. A topic can apply 
 - **CEA production:** Industry Value Chain → Buyer Specification → Crop Cycle & Yield → Sellable Output → Resource Cost → Full Cost per kg → Offtake Validation.
 - **Technology product:** Customer Problem → Requirements → Prototype → Verification → Product Cost → Compliance Applicability → Paid Pilot → Product/Support Economics.
 - **Tendering:** Procurement Map → Selection Criteria → Qualification Evidence → Bid/No-bid → Tender Price → Contract Delivery.
+
+- **Low-friction utility product:** Consumer Behaviour → Buyer Problem → Value Proposition → UX / Cognitive Load → Minimal Utility MVP → Verification → Paid Test → CAC / Contribution / Retention review.
 
 ## Topic status
 

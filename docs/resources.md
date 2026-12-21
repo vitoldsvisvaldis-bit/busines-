@@ -21,6 +21,7 @@
 
 ### Клиенты, предпринимательство и бизнес-модель
 
+- **Josh Kaufman — The Personal MBA.** Обзорная система бизнес-функций: создание ценности, маркетинг, продажи, производство, финансы и управление. Использовать как вводную карту всего предприятия.
 - **Rob Fitzpatrick — The Mom Test.** Customer discovery, вопросы клиентам и защита от ложноположительных ответов. Главная идея: изучать прошлое поведение и конкретные проблемы, а не просить оценить идею.
 - **Alexander Osterwalder, Yves Pigneur — Business Model Generation.** Business Model Canvas, сегменты, каналы, отношения с клиентами, ключевые ресурсы и структура затрат.
 - **Alexander Osterwalder et al. — Value Proposition Design.** Соответствие предложения задачам, проблемам и выгодам клиента.
@@ -38,6 +39,7 @@
 
 - **Ronald D. Kay, William M. Edwards, Patricia A. Duffy — Farm Management.** Экономика фермерского предприятия, производственные решения, бюджетирование, управление активами и ресурсами.
 - **Nigel Slack, Alistair Brandon-Jones — Operations Management.** Процессы, мощность, качество, запасы, поставщики и производительность.
+- **Eliyahu M. Goldratt — The Goal.** Введение в Theory of Constraints и анализ производственных ограничений; использовать как прикладное дополнение к учебнику по Operations Management.
 - **Eliyahu M. Goldratt, Jeff Cox — The Goal.** Художественно изложенная теория ограничений (Theory of Constraints); полезна для понимания узких мест, но не заменяет учебник по Operations Management.
 
 ### Продажи и коммерческие переговоры
